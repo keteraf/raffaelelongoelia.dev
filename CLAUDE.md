@@ -11,7 +11,7 @@ Personal portfolio website for Raffaele Longo Elia — a terminal-themed interac
 ```bash
 npm run dev          # Start dev server (Nuxt DevTools enabled)
 npm run build        # Production build → .nuxt/
-npm run generate     # Static site → .output/public/ (deployed via FTP)
+npm run generate     # Static site → .output/public/ (deployed via Laravel Cloud)
 npm run preview      # Preview production build via Nitro server
 npm run lint         # ESLint check
 npm run lint:fix     # ESLint auto-fix
@@ -35,7 +35,7 @@ The app is a single-page portfolio (`app/pages/index.vue`) with a terminal emula
 
 **i18n:** Default locale is `en`; `it` is also supported. Locale files are in `i18n/locales/`. Strategy is `no_prefix` (no URL prefix).
 
-**Deployment:** GitHub Actions on push to `master` or `v*.*.*` tags — runs `npm run generate` and FTP-deploys `./dist/` (symlink to `.output/public/`) to OVH.
+**Deployment:** handled by Laravel Cloud (the former GitHub Actions workflow that FTP-deployed to OVH has been removed).
 
 ## Code Style
 
