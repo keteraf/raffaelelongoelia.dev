@@ -20,16 +20,27 @@
     "@pinia/nuxt": "^0.11.2",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.1.16",
-    "eslint": "^9.39.1",
-    "nuxt": "^4.2.1",
+    "nuxt": "^4.7.1",
     "nuxt-og-image": "^6.3.2",
     "pinia": "^3.0.3",
-    "satori": "^0.26.0",
     "tailwindcss": "^4.1.16",
     "vue": "^3.5.22",
     "vue-router": "^4.6.3"
   },
   "devDependencies": {
-    "@ssignal/cli": "^0.1.0"
+    "@ssignal/cli": "^0.1.0",
+    "@takumi-rs/core": "^2.22.1",
+    "eslint": "^10.16.0",
+    "harfbuzzjs": "^0.4.12",
+    "satori": "^0.64.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.27.7": true
+  },
+  "overrides": {
+    "tar": "^8.0.2",
+    "esbuild": "^0.28.1",
+    "minimatch": "^11.0.8"
   }
 }
